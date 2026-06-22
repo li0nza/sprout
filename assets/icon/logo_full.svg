@@ -1,0 +1,18 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1C2C22"/>
+      <stop offset="1" stop-color="#0E1410"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+  <circle cx="512" cy="470" r="300" fill="#4CAF7D" opacity="0.12"/>
+  <!-- stem -->
+  <rect x="492" y="455" width="40" height="330" rx="20" fill="#2E7D52"/>
+  <!-- left leaf -->
+  <path d="M512 590 C 360 575 285 455 322 332 C 470 348 540 470 512 590 Z" fill="#4CAF7D"/>
+  <!-- right leaf -->
+  <path d="M512 540 C 664 525 739 405 702 282 C 554 298 484 420 512 540 Z" fill="#62C595"/>
+  <!-- seed / sun accent -->
+  <circle cx="512" cy="300" r="48" fill="#FF8A3D"/>
+</svg>
